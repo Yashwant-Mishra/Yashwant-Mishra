@@ -1,16 +1,18 @@
-## Hi there 👋
+![Yash Mishra — Python, Linux and cybersecurity](./banner.svg)
 
-<!--
-**Yashmishra00125/Yashmishra00125** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m Yash, an engineering student. I like to start with a question I can test in a small program. One that caught my attention was how a chatbot decides which language to reply in when a conversation switches between Hindi and English.
 
-Here are some ideas to get you started:
+## Featured project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [Hindi–English chat experiment](https://github.com/Yashmishra00125/project/blob/main/mega.py)
+
+A short Python script sends a sample conversation about music to the OpenAI API and prints a suggested reply. The example includes Hindi written in Latin script, so the language can change even when the alphabet stays the same.
+
+**What I’d test next** — Keep the conversation the same, change only the last message from Hindi to English, and compare the language and tone of the replies.
+
+## What I’m learning
+
+- **Linux** — Working with files and directories from the command line.
+- **Defensive security** — Reading Windows sign-in events and identifying suspicious links.
+
+[Browse my repositories](https://github.com/Yashmishra00125?tab=repositories)
