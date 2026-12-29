@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="210" viewBox="0 0 1000 210" role="img" aria-label="Yashwant Mishra | Cyber Security">
+<defs>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.1" fill="#21405a"/></pattern>
+<linearGradient id="shade"><stop stop-color="#081827"/><stop offset=".5" stop-color="#0b2436"/><stop offset="1" stop-color="#081827"/></linearGradient>
+</defs>
+<rect width="1000" height="210" rx="16" fill="url(#shade)"/><rect width="1000" height="210" fill="url(#dots)" rx="16"/>
+<g stroke="#36d4ee" fill="none" stroke-width="2"><path d="M0 85H92L130 123H183M0 134H70L97 161H151M1000 85H908L870 123H817M1000 134H930L903 161H849" opacity=".55"/>
+<circle cx="183" cy="123" r="4"/><circle cx="817" cy="123" r="4"/><circle cx="151" cy="161" r="4"/><circle cx="849" cy="161" r="4"/></g>
+<g text-anchor="middle"><text x="500" y="48" font-family="monospace" font-size="17" letter-spacing="4" fill="#62e8ff">CYBER SECURITY</text>
+<text x="500" y="119" font-family="Arial, sans-serif" font-weight="700" font-size="61" fill="#f1f8ff">Yashwant Mishra</text>
+<text x="500" y="167" font-family="monospace" font-size="20" fill="#67e8f9">GRC · IT Audit · Cloud Security · Web App Security</text></g>
+<circle cx="92" cy="85" r="4" fill="#60edff"><animate attributeName="opacity" values="1;.2;1" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="908" cy="85" r="4" fill="#60edff"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle></svg>
